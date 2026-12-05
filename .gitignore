@@ -1,0 +1,18 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.env
+.DS_Store
+
+# Trained weights (>100 MB GitHub file size limit; run `python main.py` to reproduce)
+saved_objects/model.pt
+*.pt
+*.pth
+
+# Local Weights & Biases offline logs
+wandb/
+
+# Assignment handout PDF
+cmpe460_assignment02.pdf
