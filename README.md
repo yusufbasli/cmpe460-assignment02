@@ -2,7 +2,7 @@
 
 **Student ID:** 122200109  
 **Student Name:** Yusuf Baslı  
-**W&B Report Link:** `<ADD_YOUR_PUBLIC_WANDB_REPORT_LINK_HERE>` *(see [Syncing W&B Runs](#weights--biases-tracking--report) below)*
+**W&B Report Link:** [CMPE 460 — Assignment 02 W&B Report](https://forge.coreweave.com/wandb/yusuf-basli-istanbul-bilgi-university/cmpe460_assignment02/reports/CMPE-460-%E2%80%94-Assignment-02:-Multilingual-Linguistic-Acceptability-%28122200109---Yusuf-Basl%C4%B1%29--VmlldzoxODQxMDkyOQ==?accessToken=k51jxaadd55oycja31k3jk7l0tsvtyhcj21fbza2p3lph0eeah08236qaeyblni6)
 
 ---
 
@@ -99,9 +99,6 @@ python main.py
 ```
 
 ### Weights & Biases Tracking & Report
-All 6 experiment runs are recorded locally under `wandb/offline-run-*`. To upload them to your W&B account and create the public report link:
-```bash
-wandb login
-wandb sync wandb/offline-run-*
-```
-Then open your `cmpe460_assignment02` project on [wandb.ai](https://wandb.ai), click **Create Report**, set sharing to **Public**, and paste the link at the top of this `README.md`.
+All 6 experiments are logged and publicly viewable in the W&B Report:
+- **Public Report:** https://forge.coreweave.com/wandb/yusuf-basli-istanbul-bilgi-university/cmpe460_assignment02/reports/CMPE-460-%E2%80%94-Assignment-02:-Multilingual-Linguistic-Acceptability-%28122200109---Yusuf-Basl%C4%B1%29--VmlldzoxODQxMDkyOQ==?accessToken=k51jxaadd55oycja31k3jk7l0tsvtyhcj21fbza2p3lph0eeah08236qaeyblni6
+- **Project:** https://forge.coreweave.com/wandb/yusuf-basli-istanbul-bilgi-university/cmpe460_assignment02
