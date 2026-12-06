@@ -1,8 +1,12 @@
-# CMPE 460 / 2026–2027 Fall — Assignment 02
+# Multilingual Linguistic Acceptability Classification (mDeBERTa-v3)
 
-**Student ID:** 122200109  
-**Student Name:** Yusuf Baslı  
-**W&B Report Link:** [CMPE 460 — Assignment 02 W&B Report](https://forge.coreweave.com/wandb/yusuf-basli-istanbul-bilgi-university/cmpe460_assignment02/reports/CMPE-460-%E2%80%94-Assignment-02:-Multilingual-Linguistic-Acceptability-%28122200109---Yusuf-Basl%C4%B1%29--VmlldzoxODQxMDkyOQ==?accessToken=k51jxaadd55oycja31k3jk7l0tsvtyhcj21fbza2p3lph0eeah08236qaeyblni6)
+![Python](https://img.shields.io/badge/Python-3.13-3776AB?logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-Transformers-EE4C2C?logo=pytorch&logoColor=white)
+![Macro F1](https://img.shields.io/badge/Val%20Macro%20F1-0.8166-brightgreen)
+![MCC](https://img.shields.io/badge/Val%20MCC-0.6362-blue)
+
+**Author:** Yusuf Baslı  
+**Weights & Biases Report:** [Interactive Experiment & Ablation Report (W&B)](https://forge.coreweave.com/wandb/yusuf-basli-istanbul-bilgi-university/cmpe460_assignment02/reports/CMPE-460-%E2%80%94-Assignment-02:-Multilingual-Linguistic-Acceptability-%28122200109---Yusuf-Basl%C4%B1%29--VmlldzoxODQxMDkyOQ==?accessToken=k51jxaadd55oycja31k3jk7l0tsvtyhcj21fbza2p3lph0eeah08236qaeyblni6)
 
 ---
 
